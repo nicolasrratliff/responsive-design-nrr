@@ -1,0 +1,66 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+
+/* Colors: #5796f9 - #d3d3d3 - #ff7a40 - #8059f7 */
+
+h1 {font-size: 5vw; font-family: "Crimson Text", serif;
+  font-weight: 700;
+  font-style: normal; padding-top: .7em;}
+
+h3 {font-size: 3em; font-family: "Crimson Text", serif;
+  font-weight: 700;
+  font-style: normal; padding-top: .7em; color: #5796f9;}
+
+
+h2 {margin: 2em auto; background-color: #d3d3d3; padding: .3em 0em; font-family: "Crimson Text", serif;
+  font-weight: 700;
+  font-style: normal; padding-top: .7em; font-size: 3em;}
+
+
+.img-header {width:70%; height: auto;}
+
+.partial-hr {background-color: black;    
+}
+
+.round {width:85%; margin: 4em auto;}
+
+.p {font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.2em;
+
+}
+
+.gallery img {width: 80%; height: auto; padding: 1em;}
+
+
+
+
+nav {margin-bottom: 2em;}
+
+.bg-dark {
+    background-color: #d3d3d3 !important;
+}
+
+.navbar-brand {
+    padding-top: var(--bs-navbar-brand-padding-y);
+    padding-bottom: var(--bs-navbar-brand-padding-y);
+    margin-right: var(--bs-navbar-brand-margin-end);
+    font-size: var(--bs-navbar-brand-font-size);
+    color: black;
+
+}
+
+.nav-link {
+    display: block;
+    padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x);
+    font-size: var(--bs-nav-link-font-size);
+    font-weight: var(--bs-nav-link-font-weight);
+    color: black;
+    text-decoration: none;
+    background: 0 0;
+    border: 0;
+    transition: color .15s 
+ease-in-out, background-color .15s 
+ease-in-out, border-color .15s 
+ease-in-out;
+}
